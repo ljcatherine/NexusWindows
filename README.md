@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="crates/nexus-app/assets/brand/nexus-icon.svg" width="112" alt="Nexus Orbit N icon">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-light.svg" alt="Nexus Desktop: An AI IDE and home-lab control room for Windows · Rust · egui">
+</picture>
 
 # Nexus Desktop
 
+[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0B1430?style=flat-square&logo=windows&logoColor=9CBCFF&labelColor=070C18)](https://github.com/ljcatherine/NexusWindows/releases) [![Rust stable](https://img.shields.io/badge/Rust-stable%20MSVC-0B1430?style=flat-square&logo=rust&logoColor=F1C07E&labelColor=070C18)](rust-toolchain.toml) [![egui](https://img.shields.io/badge/UI-egui%200.37-0B1430?style=flat-square&labelColor=070C18)](crates/nexus-ui) [![AI](https://img.shields.io/badge/AI-Codex%20%C2%B7%20Claude%20Code-0B1430?style=flat-square&logo=anthropic&logoColor=C9ADFF&labelColor=070C18)](#ai-providers) [![Version 1.0.0](https://img.shields.io/badge/release-1.0.0-0B1430?style=flat-square&labelColor=070C18)](https://github.com/ljcatherine/NexusWindows/releases/latest)
+
 **An AI IDE and home-lab control room for Windows, in Rust.**<br>
 The Windows companion to the [Nexus iPhone app](https://github.com/ljcatherine/Nexus), in the Midnight Liquid Glass design.
-
-[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0B1430?style=flat-square&logo=windows&logoColor=9CBCFF&labelColor=070C18)](https://github.com/ljcatherine/NexusWindows/releases)
-[![Rust stable](https://img.shields.io/badge/Rust-stable%20MSVC-0B1430?style=flat-square&logo=rust&logoColor=F1C07E&labelColor=070C18)](rust-toolchain.toml)
-[![egui](https://img.shields.io/badge/UI-egui%200.37-0B1430?style=flat-square&labelColor=070C18)](crates/nexus-ui)
-[![AI](https://img.shields.io/badge/AI-Codex%20%C2%B7%20Claude%20Code-0B1430?style=flat-square&logo=anthropic&logoColor=C9ADFF&labelColor=070C18)](#ai-providers)
-[![Version 1.0.0](https://img.shields.io/badge/release-1.0.0-0B1430?style=flat-square&labelColor=070C18)](https://github.com/ljcatherine/NexusWindows/releases/latest)
 
 [**Download**](https://github.com/ljcatherine/NexusWindows/releases/latest) ·
 [Status](docs/STATUS.md) ·
@@ -22,6 +22,19 @@ The Windows companion to the [Nexus iPhone app](https://github.com/ljcatherine/N
 </div>
 
 ---
+
+## Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/highlights-light.svg">
+  <img src="assets/readme/highlights-light.svg" alt="Nexus Desktop at a glance: 4 areas; 15+ languages; 4 agent modes; 30 min Debian write unlock.">
+</picture>
+
+- **4 areas:** IDE, AI, infrastructure and security.
+- **15+ languages** with syntax highlighting, multi-cursor, minimap and split view.
+- **4 agent modes:** Ask, Plan, Agent and Bypass, for Codex and Claude Code.
+- **30-minute write unlock** for Debian, held by the owner; agents never can.
 
 ## What it does
 

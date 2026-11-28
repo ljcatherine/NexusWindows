@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="535" viewBox="0 0 1200 535" role="img" aria-label="Nexus Desktop on a Windows PC drives the Codex and Claude Code CLIs (and a DeepSeek Harness CLI) locally, connects to a NixOS host over SSH with pinned host keys, reads a read-only catalog from the nexus-ro helper over an SSH forced command, and relays through Cloudflare Access to the Nexus gateway on the Debian server. The Nexus iPhone app can unlock it with a one-time passcode.">
+<title>How Nexus Desktop for Windows connects</title>
+<rect width="1200" height="535" rx="14" fill="#0b1430"/>
+<rect x="0.5" y="0.5" width="1199" height="534" rx="14" fill="none" stroke="#1d3566"/>
+<circle cx="48" cy="47" r="6" fill="#9cbcff"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.5" fill="#8fa0c8">NEXUS DESKTOP · WINDOWS</text>
+<rect x="30" y="170" width="270" height="335" rx="12" fill="none" stroke="#1d3566" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="46" y="194" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#8fa0c8">WINDOWS PC</text>
+<rect x="770" y="110" width="390" height="400" rx="12" fill="none" stroke="#1d3566" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="786" y="134" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#8fa0c8">DEBIAN SERVER</text>
+<path id="e0" d="M160 144 L160 210" fill="none" stroke="#1d3566" stroke-width="2" stroke-dasharray="5 6"/>
+<path id="e1" d="M70 274 L70 336 L100 336" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e2" d="M70 336 L70 401 L100 401" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e3" d="M270 225 L360 225 L360 173 L450 173" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e4" d="M270 245 L800 245" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e5" d="M270 262 L310 262 L310 403 L450 403" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e6" d="M670 403 L800 403" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<rect x="50" y="80" width="220" height="64" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="160.0" y="109" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Nexus iPhone app</text>
+<text x="160.0" y="128" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">offline · shared key</text>
+<rect x="50" y="210" width="220" height="64" rx="10" fill="#111d40" stroke="#9cbcff" stroke-width="2"/>
+<text x="160.0" y="239" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Nexus Desktop</text>
+<text x="160.0" y="258" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">Rust · egui</text>
+<rect x="100" y="310" width="170" height="52" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="185.0" y="333" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Codex CLI</text>
+<text x="185.0" y="352" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">app-server</text>
+<rect x="100" y="375" width="170" height="52" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="185.0" y="398" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Claude Code CLI</text>
+<text x="185.0" y="417" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">stream-json</text>
+<rect x="100" y="440" width="170" height="52" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="185.0" y="463" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">DeepSeek Harness</text>
+<text x="185.0" y="482" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">CLI</text>
+<rect x="450" y="140" width="220" height="66" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="560.0" y="170" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">NixOS host</text>
+<text x="560.0" y="189" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">SSH · pinned host keys</text>
+<rect x="450" y="370" width="220" height="66" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="560.0" y="400" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Cloudflare Access</text>
+<text x="560.0" y="419" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">relay</text>
+<rect x="800" y="210" width="330" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="965.0" y="242" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">nexus-ro helper</text>
+<text x="965.0" y="261" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">read-only catalog</text>
+<rect x="800" y="370" width="330" height="66" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="965.0" y="408" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Nexus gateway</text>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e0"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e0"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e1"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e1"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="2.4s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="2.4s" begin="0.81s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="2.4s" begin="1.63s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="5.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="5.6s" begin="1.86s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="5.6s" begin="3.72s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="3.4s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="3.4s" begin="1.13s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="3.4s" begin="2.25s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e6"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e6"/></animateMotion></circle>
+<rect x="174" y="169" width="120.8" height="19" rx="6" fill="#0b1430"/>
+<text x="180" y="182" text-anchor="start" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9cbcff">one-time passcode</text>
+<rect x="471.4" y="224" width="127.2" height="19" rx="6" fill="#0b1430"/>
+<text x="535" y="237" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9cbcff">SSH forced command</text>
+</svg>

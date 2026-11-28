@@ -86,28 +86,11 @@ code from the iPhone app.
 
 ## How the pieces fit
 
-```mermaid
-flowchart LR
-    subgraph PC["Windows PC"]
-        D["Nexus Desktop"]
-        CX["Codex CLI"]
-        CC["Claude Code CLI"]
-        DS["DeepSeek Harness CLI"]
-    end
-    P["Nexus iPhone app"]
-    N["NixOS host"]
-    subgraph DEB["Debian server"]
-        RO["nexus-ro helper<br/>read-only catalog"]
-        GW["Nexus gateway"]
-    end
-    CF["Cloudflare Access"]
-
-    D -- "app-server / stream-json" --> CX & CC
-    D -- "SSH, pinned host keys" --> N
-    D -- "SSH forced command" --> RO
-    D -- "relay" --> CF --> GW
-    P -. "one-time passcode<br/>(offline, shared key)" .-> D
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-light.svg">
+  <img src="assets/readme/architecture-light.svg" alt="Nexus Desktop on a Windows PC drives the Codex and Claude Code CLIs (and a DeepSeek Harness CLI) locally, connects to a NixOS host over SSH with pinned host keys, reads a read-only catalog from the nexus-ro helper over an SSH forced command, and relays through Cloudflare Access to the Nexus gateway on the Debian server. The Nexus iPhone app can unlock it with a one-time passcode.">
+</picture>
 
 ## Install
 
